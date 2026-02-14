@@ -1,0 +1,118 @@
+/* Fonts & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial',sans-serif; /* We'll use Arial as a safe modern font */
+}
+
+body {
+    background-color:#ffffff; /* white */
+    color: #000000; /* Black */
+}
+
+/* Header & Nav */
+header {
+    background-color: #000000;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+*/ About section*/
+#About{
+    padding: 50px 20px;
+    text-align: center;/* this centers the heading and the paragraph*/
+    max-width: 800px; /* this prevents the text from stretching too wide*/
+    margin: 0 auto;  /* this centers the whole section on the page */
+}
+.logo span {
+    color: #6A0DAD; /* Putple */
+}
+nav ul {
+    list-style: none;
+    margin-top: 10px;
+    display: flex;   /* makes them a row */
+    justify-content: center; /* centers them horizontally */
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color:white;
+    text-decoration: none;
+}
+
+/* Hero section */
+#hero {
+    background-color:#000000;
+    color:white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.highlight {
+    color: #ff8c00 !important;/* orange accent */
+}
+
+.cta-btn {
+    background-color: #6A0DAD; /* Purple */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Projects Section */
+#projects {
+    padding: 50px 20px;
+    /*  */  text-align: center;/* "this centers the mini projects" heading*/
+}
+
+.project-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    border: 2px solid #6A0DAD;/* changed to purple boder */
+    background-color: #f9f4ff;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+#active-project {
+border-color:#6A0DAD; /* Purple border for the current project */
+background-color:#f9f4ff;
+}
+
+footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px; /* Makes the big text smaller on phone */
+    }
+    .project-card { 
+    width: 90%; /* Makes boxes wider on mobile screens */
+    margin: 10px auto;
+   }
+}
+footer a {
+    color:#FF8C00 !important;/* Forces the Linkedin link to be Orange */
+    text-decoration: underline;/* Keep the underline so it's clearly a link */
+}
